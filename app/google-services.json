@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1032561900234",
+    "project_id": "salud-financiera-d4b23",
+    "storage_bucket": "salud-financiera-d4b23.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1032561900234:android:5ca3cd275a5b4358af5233",
+        "android_client_info": {
+          "package_name": "com.example.saludfinanciera"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKwZHWHDpatNyFctFjWSWtGa6e55_a17Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
